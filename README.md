@@ -4,7 +4,7 @@ SpaceX has a goal for a cognizant sun and an interplanetary humanity. To aid in 
 
 A ship that can be inspected, cleared, and flown again is part of that work. Heat-shield wafers are on the critical path. This plug-in takes the manufacturer’s recorded width degradation pattern and the thickness no-go spec, and it prints a maintenance sheet a crew can walk: which wafers are operational, which have about 10 runs left, which have about 5, and which must be replaced before the next launch. Off-spec wafers are listed with row, bay, station, and clock, nose to aft and belly first, so the turnaround is not spent hunting tiles.
 
-Author: Marcus Scott Okutsu · Independent researcher · Clovis, California  
+Author: Marcus Scott Okutsu · Independent researcher · Fresno, California  
 Program: SIPR · Quadratic Relativity
 
 This is an independent constitutive plug-in. It is not a SpaceX product, it does not speak for SpaceX, and the numbers in the demo are stand-ins, not flight limits. The host keeps the real pattern, the real no-go, and the decision to fly.
